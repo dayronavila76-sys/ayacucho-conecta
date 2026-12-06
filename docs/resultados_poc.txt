@@ -1,0 +1,9 @@
+RandomForestClassifier exactitud: 91.67 precision: 100.0 recall: 72.73 F1: 84.21
+[[25  0]
+ [ 3  8]]
+DecisionTreeClassifier exactitud: 88.89 precision: 81.82 recall: 81.82 F1: 81.82
+[[23  2]
+ [ 2  9]]
+LogisticRegression exactitud: 77.78 precision: 100.0 recall: 27.27 F1: 42.86
+[[25  0]
+ [ 8  3]]

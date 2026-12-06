@@ -1,0 +1,14 @@
+test_01_generar_y_guardar (test_pmv.Pruebas.test_01_generar_y_guardar) ... ok
+test_02_dias_invalidos (test_pmv.Pruebas.test_02_dias_invalidos) ... ok
+test_03_presupuesto_invalido (test_pmv.Pruebas.test_03_presupuesto_invalido) ... ok
+test_04_sin_intereses (test_pmv.Pruebas.test_04_sin_intereses) ... ok
+test_05_presupuesto_insuficiente (test_pmv.Pruebas.test_05_presupuesto_insuficiente) ... ok
+test_06_error_bd (test_pmv.Pruebas.test_06_error_bd) ... ok
+test_07_varias_opciones (test_pmv.Pruebas.test_07_varias_opciones) ... ok
+test_08_ia (test_pmv.Pruebas.test_08_ia) ... ok
+test_09_agencias (test_pmv.Pruebas.test_09_agencias) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.956s
+
+OK
